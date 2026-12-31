@@ -265,8 +265,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .stat:nth-child(3){background:var(--blue)}
 .stat:nth-child(4){background:#dedfff;color:var(--ink)}
 .stat span{opacity:1}
-section.contact{background:#1b1b28}
-.contact-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1b1b28 10%,#212045e8 28%,#312f8166 47%,transparent 60%);pointer-events:none}
 .cta .kicker::before,.contact .btn:not(.ghost){background:var(--lime)}
 .contact .btn:not(.ghost):hover{background:#dcff94}
-@media(max-width:860px){.contact-bg::after{background:linear-gradient(180deg,#1b1b28 15%,#212045ed 35%,#312f8166 52%,transparent 65%)}}
