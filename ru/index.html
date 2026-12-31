@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Право движения — кейс лендинга для юридического бюро · Максим Коцарь</title>
+<meta content="Как я спроектировал лендинг для пострадавших в ДТП. От проверки выплаты по ОСАГО до бесплатной консультации с юристом." name="description"/>
+<meta content="Право движения — кейс лендинга для юридического бюро · Максим Коцарь" property="og:title"/>
+<meta content="Как я спроектировал лендинг для пострадавших в ДТП. От проверки выплаты по ОСАГО до бесплатной консультации с юристом." property="og:description"/>
+<meta content="website" property="og:type"/>
+<link href="style.css?v=8" rel="stylesheet"/>
+<link href="assets/img/favicon.png" rel="icon" type="image/png"/>
+</head>
+<body>
+<header class="bar">
+<div class="wrap">
+<span class="name-ph">
+<img alt="" height="30" src="assets/img/maksim-avatar.webp" width="30"/>
+        Максим Коцарь<em> · дизайнер-маркетолог</em>
+</span>
+<nav aria-label="Разделы" class="nav">
+<a href="#task">Задача</a>
+<a href="#process">Процесс</a>
+<a href="#decisions">Решения</a>
+<a href="#design">Дизайн</a>
+<a href="#result">Итог</a>
+<a href="#reflection">Выводы</a>
+</nav>
+<div class="bar-r">
+<a class="btn" href="#contact">Связаться</a>
+<button aria-controls="menu" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button"><i></i></button>
+</div>
+</div>
+<nav aria-label="Мобильные разделы" class="menu" id="menu">
+<small>Разделы</small>
+<a href="#task">Задача</a>
+<a href="#process">Процесс</a>
+<a href="#decisions">Решения</a>
+<a href="#design">Дизайн</a>
+<a href="#result">Итог</a>
+<a href="#reflection">Выводы</a>
+<a class="btn" href="#contact">Связаться</a>
+</nav>
+<div aria-hidden="true" class="progress"></div>
+</header>
+<main>
+<div class="hero">
+<div class="wrap">
+<div class="hb-top">
+<div>
+<div class="kicker">Кейс · Юридические услуги</div>
+<h1>
+<span class="hb-name">Право движения</span>
+<span class="hb-sub">лендинг для юридического бюро, которое помогает пострадавшим в ДТП</span>
+</h1>
+</div>
+<div class="hb-right">
+<p class="lead">Страховая перечислила деньги, а лечение ещё продолжается. Как понять, всё ли учли и стоит ли платить юристу? Я построил страницу вокруг этих вопросов и показал, что можно выяснить за 20 минут бесплатной консультации.</p>
+<a class="site-link" href="https://lawyer.kotsardesign.com/ru/" rel="noopener" target="_blank">Открыть сайт <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+<div class="teaser-frame">
+<a aria-label="Открыть сайт Право движения" class="browser-shot" href="https://lawyer.kotsardesign.com/ru/" rel="noopener" target="_blank">
+<div aria-hidden="true" class="browser-top"><i></i><i></i><i></i><span>lawyer.kotsardesign.com/ru/</span></div>
+<img alt="Лендинг бюро «Право движения»" height="840" src="assets/img/home.webp" width="1440"/>
+</a>
+</div>
+<div class="hb-meta">
+<div>
+<small>Проект</small>
+<strong>Право движения</strong>
+<span>Юридическое бюро в Москве</span>
+</div>
+<div>
+<small>Моя роль</small>
+<strong>Дизайнер-маркетолог</strong>
+<span>Анализ конкурентов, тексты, дизайн и адаптивы</span>
+</div>
+<div>
+<small>Структура</small>
+<strong>6 ситуаций после ДТП</strong>
+<span>4 расчёта выплат, стоимость услуг и запись</span>
+</div>
+<div class="res">
+<small>Результат за месяц</small>
+<strong>60 обращений</strong>
+<span>1 100 переходов из рекламы, конверсия 5,45%</span>
+</div>
+</div>
+</div>
+</div>
+<section id="task">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="kicker">Задача</div>
+<h2>Помочь человеку понять, стоит ли обращаться к юристу</h2>
+</div>
+<p class="lead">У бюро была задача получать обращения из рекламы. У человека после аварии — разобраться с выплатой, пока он лечится, пропускает работу и собирает документы.</p>
+</div>
+<p class="obj-intro">Я изучил сайты конкурентов и выделил четыре вопроса, на которые посетителю важно получить ответ до первого звонка.</p>
+<div class="objections">
+<div class="obj">
+<div class="q">«Всё ли мне оплатили?»</div>
+<p>В банковском приложении видна сумма перевода. Из неё непонятно, учла ли страховая вторую травму и потерянный заработок.</p>
+</div>
+<div class="obj">
+<div class="q">«А если я ещё лечусь?»</div>
+<p>Сегодня есть выписка и первые чеки. Через неделю врач может назначить реабилитацию. Какие документы сохранять уже сейчас?</p>
+</div>
+<div class="obj">
+<div class="q">«Сколько останется после оплаты юриста?»</div>
+<p>Даже если страховая доплатит, часть денег уйдёт на сопровождение. Чтобы принять решение, нужно сопоставить обе суммы.</p>
+</div>
+<div class="obj">
+<div class="q">«Мне придётся идти в суд?»</div>
+<p>Человек готов обсудить письмо страховой, но пока не готов к долгому спору. Ему важно понимать, какие шаги он может сделать сам.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="process">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="kicker">Процесс</div>
+<h2>От вопроса о выплате до разговора с юристом</h2>
+</div>
+<p class="lead">Я разложил путь посетителя на шесть шагов. Сначала человек узнаёт свою ситуацию, затем видит, что проверит юрист. Перед записью он может оценить расходы и выбрать объём помощи.</p>
+</div>
+<div class="journey">
+<span>Вопрос о выплате</span><em>→</em><span>Своя ситуация</span><em>→</em><span>Помощь юриста</span><em>→</em><span>Расчёт</span><em>→</em><span>Стоимость</span><em>→</em><span>Запись</span>
+</div>
+<div class="proto-grid">
+<figure class="proto-figure">
+<div class="proto-canvas">
+<div class="proto-bar short"></div>
+<div class="proto-row">
+<div class="proto-content">
+<div class="proto-bar medium"></div>
+<div class="proto-bar"></div>
+<div class="proto-bar medium"></div>
+<div class="proto-button"></div>
+</div>
+<div class="proto-box dark"></div>
+<div class="proto-content">
+<div class="proto-box"></div>
+<div class="proto-box"></div>
+</div>
+</div>
+<div class="proto-bar short"></div>
+</div>
+<figcaption>01 · Проверка выплаты и знакомство с юристом</figcaption>
+</figure>
+<figure class="proto-figure">
+<div class="proto-canvas">
+<div class="proto-bar short"></div>
+<div class="proto-bar medium"></div>
+<div class="proto-row">
+<div class="proto-box"></div>
+<div class="proto-box dark"></div>
+<div class="proto-box"></div>
+</div>
+<div class="proto-row">
+<div class="proto-box"></div>
+<div class="proto-box"></div>
+<div class="proto-box"></div>
+</div>
+<div class="proto-button"></div>
+</div>
+<figcaption>02 · Шесть ситуаций и порядок работы</figcaption>
+</figure>
+<figure class="proto-figure">
+<div class="proto-canvas">
+<div class="proto-bar short"></div>
+<div class="proto-bar medium"></div>
+<div class="proto-row">
+<div class="proto-box"></div>
+<div class="proto-box"></div>
+</div>
+<div class="proto-box dark"></div>
+<div class="proto-button"></div>
+</div>
+<figcaption>03 · Стоимость помощи и запись на консультацию</figcaption>
+</figure>
+</div>
+<p class="quote-note">Я поставил расчёты перед тарифами. Когда человек видит рядом доплату и стоимость работы, ему легче решить, поручить ли юристу весь спор или только подготовку заявления.</p>
+</div>
+</section>
+<section id="decisions">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="kicker">Ключевые решения</div>
+<h2>Какие вопросы я снял до первого звонка</h2>
+</div>
+<p class="lead">Для каждого возражения я выбрал подходящий формат. Ситуации удобно просматривать в карточках, деньги проще сравнить в расчёте, а порядок действий — прочитать по шагам.</p>
+</div>
+<div class="decisions">
+<article class="dec">
+<div class="n">01</div>
+<h3>Конкретная задача на первом экране</h3>
+<p>В заголовке предложил проверить, всё ли учла страховая. Рядом показал юриста, длительность разговора и условия первой консультации.</p>
+</article>
+<article class="dec">
+<div class="n">02</div>
+<h3>Шесть точек входа</h3>
+<p>Кто-то ещё лечится, кто-то уже получил отказ, а кто-то ехал пассажиром. Посетитель находит себя без знания юридических терминов.</p>
+</article>
+<article class="dec">
+<div class="n">03</div>
+<h3>Вопросы на языке клиента</h3>
+<p>Чтобы объяснить потерю заработка, я описал пропущенные смены, премию и больничный. Так проще понять, о чём спросить юриста.</p>
+</article>
+<article class="dec">
+<div class="n">04</div>
+<h3>Понятные границы работы</h3>
+<p>Разделил работу на проверку документов, расчёт расходов, обращение в страховую и сопровождение. Клиент сам выбирает, где ему нужна помощь.</p>
+</article>
+<article class="dec">
+<div class="n">05</div>
+<h3>Сумма на руках</h3>
+<p>В каждом расчёте отделил первоначальную выплату от доплаты. Из доплаты вычел цену работы юриста и выделил остаток крупным шрифтом.</p>
+</article>
+<article class="dec">
+<div class="n">06</div>
+<h3>Короткая запись с телефона</h3>
+<p>В форме можно выбрать звонок или письмо. Дата ДТП и описание вопроса необязательны, загружать медицинские документы не нужно.</p>
+</article>
+</div>
+</div>
+</section>
+<section id="design">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="kicker">Дизайн</div>
+<h2>Как выделить главное в сложном расчёте</h2>
+</div>
+<div>
+<p class="lead">На тёмном фоне я разместил ключевые вопросы, на светлом — пояснения. Синим и салатовым выделил суммы и действия. Один и тот же принцип работает на большом экране и на телефоне.</p>
+<dl class="legend">
+<dt class="tag t-trust">Доверие</dt>
+<dd>кто ведёт дело и за что платит клиент</dd>
+<dt class="tag t-want">Ясность</dt>
+<dd>цифры и шаги, которые легко сравнить</dd>
+<dt class="tag t-buy">Действие</dt>
+<dd>звонок или запись через форму</dd>
+</dl>
+</div>
+</div>
+<figure class="shot">
+<div class="media">
+<img alt="Проверка выплаты за первый разговор" height="840" loading="lazy" src="assets/img/home.webp" width="1440"/>
+</div>
+<figcaption class="cap">
+<h3>Проверка выплаты за первый разговор<span class="tags"><span class="tag t-want">Ясность</span><span class="tag t-buy">Действие</span></span></h3>
+<p>Человеку сразу видно, с кем он будет говорить, сколько времени займёт консультация и нужно ли за неё платить. Рядом две возможности — оставить контакты или сразу позвонить.</p>
+</figcaption>
+</figure>
+<figure class="shot">
+<div class="media">
+<img alt="Шесть ситуаций после аварии" height="898" loading="lazy" src="assets/img/stages.webp" width="1440"/>
+</div>
+<figcaption class="cap">
+<h3>Шесть ситуаций после аварии<span class="tags"><span class="tag t-want">Ясность</span></span></h3>
+<p>В одной сетке собраны разные поводы для обращения. Можно найти свою ситуацию по короткому заголовку и сразу перейти к обсуждению.</p>
+</figcaption>
+</figure>
+<figure class="shot">
+<div class="media">
+<img alt="Вопросы, которые возникают во время лечения" height="744" loading="lazy" src="assets/img/concerns.webp" width="1440"/>
+</div>
+<figcaption class="cap">
+<h3>Вопросы, которые возникают во время лечения<span class="tags"><span class="tag t-want">Ясность</span></span></h3>
+<p>Расходы на реабилитацию, пропущенные смены и повторные запросы справок я показал через бытовые детали. Каждая карточка помогает сформулировать вопрос для консультации.</p>
+</figcaption>
+</figure>
+<figure class="shot">
+<div class="media">
+<img alt="Что берёт на себя юрист" height="820" loading="lazy" src="assets/img/help.webp" width="1440"/>
+</div>
+<figcaption class="cap">
+<h3>Что берёт на себя юрист<span class="tags"><span class="tag t-trust">Доверие</span><span class="tag t-want">Ясность</span></span></h3>
+<p>Слева — три шага для клиента. Справа — работа бюро, от сверки выписок до ответа страховой. Человеку понятно, где заканчивается его часть работы.</p>
+</figcaption>
+</figure>
+<figure class="shot">
+<div class="showcase-pair">
+<div class="media">
+<img alt="Расчёты выплат по ОСАГО" height="945" loading="lazy" src="assets/img/cases.webp" width="1440"/>
+</div>
+<div class="media">
+<img alt="Стоимость услуг юриста" height="931" loading="lazy" src="assets/img/cost.webp" width="1440"/>
+</div>
+</div>
+<figcaption class="cap">
+<h3>Сколько останется после оплаты услуг<span class="tags"><span class="tag t-trust">Доверие</span><span class="tag t-want">Ясность</span></span></h3>
+<p>При доплате 80 000 ₽ и стоимости сопровождения 15 000 ₽ у клиента остаётся 65 000 ₽. Ниже можно сравнить подготовку заявления, досудебную работу и ведение дела в суде.</p>
+</figcaption>
+</figure>
+<figure class="shot">
+<div class="media">
+<img alt="Форма консультации" height="842" loading="lazy" src="assets/img/form.webp" width="1440"/>
+</div>
+<figcaption class="cap">
+<h3>Запись без сбора документов<span class="tags"><span class="tag t-trust">Доверие</span><span class="tag t-buy">Действие</span></span></h3>
+<p>В форме я оставил выбор канала связи. Если удобнее позвонить, номер и часы работы видны рядом. Заранее готовить выписки и загружать файлы не требуется.</p>
+</figcaption>
+</figure>
+<figure class="shot">
+<div class="mobile-stage">
+<div class="phones">
+<div class="phone">
+<img alt="Первый экран на телефоне" height="844" loading="lazy" src="assets/img/mobile.webp" width="390"/>
+</div>
+<div class="phone">
+<img alt="Стоимость услуг на телефоне" height="844" loading="lazy" src="assets/img/mobile-cost.webp" width="390"/>
+</div>
+</div>
+</div>
+<figcaption class="cap">
+<h3>88% трафика — с телефона<span class="tags"><span class="tag t-buy">Действие</span></span></h3>
+<p>На узком экране кнопки расположены друг под другом, а тарифы собраны в одну колонку. Чтобы сравнить варианты помощи, достаточно прокрутить страницу вниз.</p>
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="result">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="kicker">Результат</div>
+<h2>60 обращений за юридической помощью за месяц</h2>
+</div>
+<p class="lead">Лендинг последовательно отвечает на три главных вопроса после ДТП. Как проверить размер компенсации? Сколько стоит помощь юриста? Кто будет общаться со страховой? Ответы помогают решиться на бесплатную консультацию.</p>
+</div>
+<div class="ba">
+<div>
+<small>Было</small>
+<p>Сложная юридическая услуга с высоким порогом доверия, финансовой неопределённостью и большим количеством возражений.</p>
+</div>
+<div>
+<small>Стало</small>
+<p>Лендинг, который объясняет процесс получения компенсации, раскрывает условия оплаты и ведёт посетителя к бесплатной консультации.</p>
+</div>
+<div>
+<small>Что получили</small>
+<p>За месяц бюро получило 60 обращений с 1 100 переходов из рекламы. Конверсия составила 5,45%.</p>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b>1 100</b><span>переходов из рекламы</span></div>
+<div class="stat"><b>60</b><span>обращений</span></div>
+<div class="stat"><b>5,45%</b><span>конверсия в обращение</span></div>
+<div class="stat"><b>88%</b><span>мобильного трафика</span></div>
+</div>
+</div>
+</section>
+<section id="review">
+<div class="wrap">
+<div class="kicker">Отзыв клиента · Юридические услуги</div>
+<figure class="review">
+<div class="review-photo">
+<img alt="Андрей Дворянкин" height="960" loading="lazy" src="assets/img/review-andrey.webp" width="800"/>
+</div>
+<div>
+<div aria-hidden="true" class="q-mark">“</div>
+<blockquote>
+<p class="q-lead">Для нашей юридической фирмы было важно, чтобы сайт вызывал доверие с первых секунд и помогал людям решиться на обращение за юридической помощью.</p>
+<p>Максим глубоко погрузился в специфику нашей работы, изучил конкурентов и разобрался в том, что беспокоит людей после автомобильных аварий. На сайте простым языком объяснил процесс получения компенсации, условия оплаты и преимущества работы с юристом.</p>
+<p>Особенно понравилось, как Максим подошёл к структуре страницы и мобильной версии. Посетитель может быстро найти ответы на свои вопросы, ознакомиться с примерами дел и записаться на бесплатную консультацию. На протяжении всей работы Максим оставался на связи, аргументировал свои решения и проявлял инициативу.</p>
+</blockquote>
+<div class="who">
+<b>Андрей Дворянкин</b> Независимый маркетолог · заказчик проекта <a class="tg" href="https://t.me/AnDnA" rel="noopener" target="_blank">@AnDnA в Telegram ↗</a>
+</div>
+</div>
+</figure>
+</div>
+</section>
+<section id="reflection">
+<div class="wrap">
+<div class="sec-head">
+<div>
+<div class="kicker">Выводы</div>
+<h2>Цена услуги понятнее рядом с суммой выплаты</h2>
+</div>
+<p class="lead">Тариф в 15 000 ₽ сам по себе мало говорит человеку после ДТП. Когда рядом стоят доплата, стоимость работы и остаток, появляется основа для решения.</p>
+</div>
+<div class="motion-note">
+<h3>Первый шаг можно сделать, даже если на руках только письмо страховой.</h3>
+<p>Поэтому я вынес условия бесплатной консультации на первый экран, а дату аварии и подробности дела оставил на усмотрение посетителя. Так человек может задать вопрос сразу, пока нужные документы ещё собирают.</p>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<picture class="contact-bg">
+<source height="2000" media="(max-width:860px)" srcset="assets/img/contact-mobile.webp" width="751"/>
+<img alt="Максим Коцарь" height="941" loading="lazy" src="assets/img/contact-desktop.webp" width="1672"/>
+</picture>
+<div class="wrap contact-grid">
+<div class="cta">
+<div class="kicker">Обсудим ваш проект</div>
+<h2>Напишите мне слово <em>«Аудит»</em></h2>
+<p class="lead">Я посмотрю страницу вашей юридической фирмы и предложу три конкретных изменения, которые помогут посетителям решиться на консультацию.</p>
+<div class="links">
+<a class="btn" href="mailto:maksim.kotsar.22@gmail.com?subject=%D0%90%D1%83%D0%B4%D0%B8%D1%82">maksim.kotsar.22@gmail.com</a>
+<a class="btn ghost" href="https://t.me/maksimkotsar" rel="noopener" target="_blank">Telegram</a>
+</div>
+<p class="sign"><b>Максим Коцарь</b>Дизайнер-маркетолог</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<span>Максим Коцарь · дизайнер-маркетолог</span>
+<span>Право движения · 2026</span>
+</div>
+</footer>
+<script defer="" src="script.js?v=2"></script>
+</body>
+</html>
